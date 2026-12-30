@@ -1,24 +1,34 @@
 
-# AI Tools & Prompts Library
+# 🤖 AI Tools & Prompts Hub
 
-Welcome to my AI Tools & Prompts Library!
+Welcome to my AI Tools & Prompts Hub!
 
-A collection of useful AI tools, creative prompts and resources.
+This repository is a collection of useful AI tools, creative prompts, tutorials, and resources.
 
-## Categories
+## 📂 Repository Contents
 
-- AI Tools
-- Image Generation Prompts
-- Video Generation Prompts
-- ChatGPT Prompts
-- Anime Prompts
-- Tutorials
-- Resources
+| Folder | Description |
+|---|---|
+| AI-Tools | Useful AI tools |
+| Image-Generation-Prompts | AI image prompts |
+| Video-Generation-Prompts | AI video prompts |
+| ChatGPT-Prompts | ChatGPT prompts |
+| Anime-Prompts | Anime-style prompts |
+| Tutorials | AI tutorials and guides |
+| Resources | Helpful AI resources |
 
-## About
+## 🎯 Purpose
 
-Explore useful AI tools, discover creative prompts and learn new AI techniques.
+- Discover useful AI tools.
+- Explore creative AI prompts.
+- Learn AI image and video generation.
+- Improve prompt engineering skills.
+- Share helpful AI resources.
 
-## Contributions
+## 🚀 More Content Coming Soon!
 
-Suggestions and contributions are welcome!
+This repository will be updated with new tools, prompts, and resources.
+
+## 👨‍💻 Created By
+
+Anurag
